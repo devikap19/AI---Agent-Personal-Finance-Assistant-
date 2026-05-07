@@ -1,6 +1,6 @@
-# 💸 FinanceAI — Conversational Personal Finance Assistant
+# 💸 FinanceAI -  Conversational Personal Finance Assistant
 
-> A multi-agent AI system that tracks your spending, detects fraud, and guides financial decisions — all through natural language.
+> A multi-agent AI system that tracks your spending and guides financial decisions — all through natural language.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
@@ -16,7 +16,7 @@ FinanceAI is a conversational finance tracker built on a **LangGraph multi-agent
 
 **Core capabilities:**
 - 💬 **Natural language expense tracking** — "I spent ₹450 on Zomato"
-- 🕵️ **Fraud detection** — flags transactions 3× above your daily average
+- 🕵️ **Unusual behaviour detection** — flags transactions 3× above your daily average
 - 🔁 **Subscription radar** — auto-detects recurring charges (Netflix, Spotify, etc.)
 - 📊 **Spending analysis** — category breakdowns, daily trends, month-end predictions
 - 🎯 **Goal simulator** — "Can I afford a ₹40,000 phone?" gets a full affordability simulation
@@ -172,7 +172,7 @@ JWT_SECRET=your_strong_random_secret_here
 streamlit run app.py
 ```
 
-The app will open at `http://localhost:8501`.
+
 
 ---
 
@@ -200,7 +200,6 @@ The dashboard page renders:
 - Metric cards (total spent, transactions count, largest transaction)
 - Category pie chart
 - Daily spending trend line
-- Fraud alert panel
 - Subscription detection list
 
 ---
